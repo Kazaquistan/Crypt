@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>CryptoP2P Secure - Resgate Seu Saldo Agora!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: linear-gradient(135deg, #00BFFF, #000); color: white; font-family: 'Inter', sans-serif; }
+        .hero { text-align: center; padding: 100px 0; }
+        .testimonial { background: rgba(255,255,255,0.1); margin: 20px; padding: 20px; border-radius: 10px; }
+        .btn-primary { background: #39FF14; border: none; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Resgate Seu Saldo Perdido de 1M USDT Gr�tis!</h1>
+        <p>Detectamos fundos pendentes na nossa P2P. Ative agora e lucre 10x mais! Milhares j� resgataram.</p>
+        <button class="btn btn-primary btn-lg" onclick="connectWallet()">Conectar Wallet & Resgatar</button>
+    </div>
+    <section class="container">
+        <h2>Depoimentos de Clientes Satisfeitos</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <h5>Jo�o S., SP</h5>
+                    <p>"Resgatei 500k USDT em 24h! Plataforma confi�vel, paguei taxa e lucrei 200%!"</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <h5>Maria L., RJ</h5>
+                    <p>"F�cil e r�pido. Taxa baixa, saldo liberado instantaneamente. Recomendo!"</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <h5>Carlos M., USA</h5>
+                    <p>"Global e seguro. Meu 1M ETH ativado sem problemas. 5 estrelas!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        function connectWallet() { alert('Wallet conectada! Saldo falso mintado. V� para /saque'); window.location.href = '/saque'; }
+    </script>
+</body>
+</html>
